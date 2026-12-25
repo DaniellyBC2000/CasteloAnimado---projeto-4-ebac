@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Castelo Animado</title>
+    <link
+        rel="icon"
+        type="image/png"
+        href="@@ENDERECO_DAS_IMAGENS/outras/icone_castelo.png"
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,700;1,700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../lib/bootstrap.min.css" />
+    <link rel="stylesheet" href="@@ENDERECO_DO_CSS">
+</head>
+<body  data-bs-spy="scroll" data-bs-target="#menu" data-bs-offset="100" data-bs-smooth-scroll="true">
+
+    <header id="header" class="sticky-top shadow-sm py-2 z-3">
+        <div class="navbar navbar-expand-lg">
+            <div class="container">
+                <h1 class="h4 fw-semibold mb-0">Castelo Animado</h1>
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <nav class="collapse navbar-collapse justify-content-end" id="menu">
+                    <ul class="nav navbar-nav nav-pills">
+                        <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#castelo">Castelo</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#personagens">Personagens</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#livros">Livros</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section id="inicio">
+            <div class="container col-12 ">
+                <div class="row">
+                    <div class="col-12 col-md-10 col-lg-6">
+                        <div id="carousel" class="carousel carousel-fade slide" data-bs-ride="carousel">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active" data-bs-interval="5000">
+                                    <img class="d-block w-100" src="@@ENDERECO_DAS_IMAGENS/carrossel/slide1.jpg" alt="Markl e o espantalho">
+                                    <div class="carousel-caption bg-dark bg-opacity-75 p-3 rounded-3">
+                                        <h5>Markl e o espantalho</h5>
+                                    </div>
+                                </div>
+                                <div class="carousel-item" data-bs-interval="5000">
+                                    <img class="d-block w-100" src="@@ENDERECO_DAS_IMAGENS/carrossel/slide2.jpg" alt="Howl, Sophia e a Bruxa">
+                                    <div class="carousel-caption bg-dark bg-opacity-75 p-3 rounded-3">
+                                        <h5>Howl, Sophia e a Bruxa</h5>
+                                    </div>
+                                </div>
+                                <div class="carousel-item" data-bs-interval="5000">
+                                    <img class="d-block w-100" src="@@ENDERECO_DAS_IMAGENS/carrossel/slide3.webp" alt="Sophia e o espantalho">
+                                    <div class="carousel-caption bg-dark bg-opacity-75 p-3 rounded-3">
+                                        <h5>Sophia e o espantalho</h5>
+                                    </div>
+                                </div>
+                                <div class="carousel-item" data-bs-interval="5000">
+                                    <img class="d-block w-100" src="@@ENDERECO_DAS_IMAGENS/carrossel/slide4.png" alt="Sophia e Howl">
+                                    <div class="carousel-caption bg-dark bg-opacity-75 p-3 rounded-3">
+                                        <h5>Sophia e Howl</h5>
+                                    </div>
+                                </div>
+                                <div class="carousel-item" data-bs-interval="5000">
+                                    <img class="d-block w-100" src="@@ENDERECO_DAS_IMAGENS/carrossel/slide5.jpg" alt="Paisagem do Castelo">
+                                    <div class="carousel-caption bg-dark bg-opacity-75 p-3 rounded-3">
+                                        <h5>Paisagem do Castelo</h5>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev" title="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next" title="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#carousel" data-bs-slide-to="0" class="active"></button>
+                                <button type="button" data-bs-target="#carousel" data-bs-slide-to="1"></button>
+                                <button type="button" data-bs-target="#carousel" data-bs-slide-to="2"></button>
+                                <button type="button" data-bs-target="#carousel" data-bs-slide-to="3"></button>
+                                <button type="button" data-bs-target="#carousel" data-bs-slide-to="4"></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-10 col-lg-6">
+                    <div class="sinopse">
+                        <h2 class="titulo">Sinopse</h2>
+                        <p>O Castelo Animado (2004), dirigido por Hayao Miyazaki no Studio Ghibli, acompanha Sophie, uma jovem chapeleira de 18 anos que é transformada em uma idosa de 90 anos por uma bruxa e busca refúgio no castelo ambulante do mago Howl para tentar quebrar a maldição.</p>
+                        <p> Sem querer ser reconhecida assim, ela foge e vai parar no castelo mágico de Howl, onde passa a trabalhar como governanta.</p>
+                        <p>O filme é uma adaptação do romance homônimo de Diana Wynne Jones e explora temas como amor, coragem e autoaceitação. Com uma animação deslumbrante e personagens cativantes, O Castelo Animado é uma obra-prima que encanta tanto crianças quanto adultos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="castelo" class="secao-castelo">
+    <div class="container">
+
+        <div class="castelo__conteudo">
+
+            <h2>O Castelo</h2>
+
+            <p class="castelo__subtitulo">
+                Uma casa que nunca fica no mesmo lugar.
+            </p>
+
+            <p class="castelo__descricao">
+                O castelo de Howl é uma construção mágica,
+                repleta de mecanismos, segredos e peculiaridades.
+                Movido por Calcifer, ele percorre diferentes lugares
+                e é lar de pessoas muito diferentes.
+            </p>
+
+        </div>
+
+    </div>
+</section>
+
+    <section id="personagens">
+            <h2 class="titulo">Personagens presentes na história</h2>
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100">
+                            <header class="card-header"> Protagonista </header>
+                                <div class="personagem__imagens">
+                                    <img src="@@ENDERECO_DAS_IMAGENS/personagens/sophie.jpg" class="imagem-principal" alt="Sophie">
+                                    <img src="@@ENDERECO_DAS_IMAGENS/personagens/sophie_2.jpg" class="imagem-hover" alt="Sophie Idosa">
+                                </div>
+                            <div class="card-body d-flex flex-column">
+                                <h4 class="card-title">Sophie</h4>
+                                <p class="card-text">Ela é a personagem principal deste filme. É a mais velha de três irmãs que trabalham como costureiras na chapelaria de sua família. Sophie é insegura quanto sua aparência e tem dificuldade em encontrar o que quer fazer.</p>
+                                <a href="#" class="btn btn-primary mt-auto">Leia mais</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100">
+                            <header class="card-header"> Protagonista </header>
+                                <div class="personagem__imagens">
+                                    <img src="@@ENDERECO_DAS_IMAGENS/personagens/howl.jpg" class="imagem-principal" alt="Howl">
+                                    <img src="@@ENDERECO_DAS_IMAGENS/personagens/howl_2.jfif" class="imagem-hover" alt="Howl">
+                                </div>
+                            <div class="card-body d-flex flex-column">
+                                <h4 class="card-title">Howl</h4>
+                                <p class="card-text">Um lindo rapaz com um imenso talento para a feitiçaria. Há rumores que se alimenta de corações de jovens e vive em um castelo em movimento.</p>
+                                <a href="#" class="btn btn-primary mt-auto">Leia mais</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100">
+                            <header class="card-header">Personagem secundário</header>
+                            <div class="personagem__imagens">
+                                <img src="@@ENDERECO_DAS_IMAGENS/personagens/calcifer.jfif" class="imagem-principal" alt="Calcifer">
+                                <img src="@@ENDERECO_DAS_IMAGENS/personagens/calcifer_2.jfif" class="imagem-hover" alt="Calcifer em outra expressão">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h4 class="card-title">Calcifer</h4>
+                                <p class="card-text">Um demônio do fogo que mantém o castelo em funcionamento por meio de um contrato mágico com Howl. Apesar de seu temperamento rabugento e sarcástico, desenvolve uma relação especial com Sophie.</p>
+                                <a href="#" class="btn btn-primary mt-auto">Leia mais</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100">
+                            <header class="card-header">Antagonista</header>
+                            <div class="personagem__imagens">
+                                <img src="@@ENDERECO_DAS_IMAGENS/personagens/bruxa.jpg" class="imagem-principal" alt="Bruxa das Terras Desoladas">
+                                <img src="@@ENDERECO_DAS_IMAGENS/personagens/bruxa_2.jfif" class="imagem-hover" alt="Bruxa após perder seus poderes">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h4 class="card-title">Bruxa das Terras Desoladas</h4>
+                                <p class="card-text">Uma poderosa feiticeira que lança uma maldição sobre Sophie após sentir ciúmes de sua relação com Howl. Ao longo da história, sua aparência e personalidade passam por mudanças inesperadas.</p>
+                                <a href="#" class="btn btn-primary mt-auto">Leia mais</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100">
+                            <header class="card-header">Personagem secundário</header>
+                            <div class="personagem__imagens">
+                                <img src="@@ENDERECO_DAS_IMAGENS/personagens/mark.jpg" class="imagem-principal" alt="Markl">
+                                <img src="@@ENDERECO_DAS_IMAGENS/personagens/markl_2.webp" class="imagem-hover" alt="Markl disfarçado">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h4 class="card-title">Markl</h4>
+                                <p class="card-text">Aprendiz de Howl e responsável por cuidar de parte das tarefas do castelo. Apesar de ainda ser uma criança, ajuda a manter a rotina da casa e acompanha Sophie em sua nova vida.</p>
+                                <a href="#" class="btn btn-primary mt-auto">Leia mais</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100">
+                            <header class="card-header">Personagem secundário</header>
+                            <div class="personagem__imagens">
+                                <img src="@@ENDERECO_DAS_IMAGENS/personagens/espantalho.jpg" class="imagem-principal" alt="Espantalho Cabeça de Nabo">
+                                <img src="@@ENDERECO_DAS_IMAGENS/personagens/espantalho_2.jpg" class="imagem-hover" alt="Espantalho revelando sua verdadeira identidade">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h4 class="card-title">Cabeça de Nabo</h4>
+                                <p class="card-text">Um espantalho encantado que Sophie encontra durante sua jornada. Mesmo sem conseguir falar, demonstra gentileza e está sempre disposto a ajudá-la.</p>
+                                <a href="#" class="btn btn-primary mt-auto">Leia mais</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>    
+    </section>
+
+    <section id="livros" class="livros">
+    <div class="container">
+        <h2 class="titulo">Inspiração literária</h2>
+
+        <div class="row align-items-center g-4">
+
+            <div class="col-12 col-md-7 col-lg-6">
+                <h3>O Castelo Animado</h3>
+                <p>
+                    Publicado em 1986, o romance de Diana Wynne Jones
+                    apresenta a história de Sophie Hatter.
+                    O Castelo Animado faz parte de uma trilogia literária
+                </p>
+                <p>
+                    A obra serviu de inspiração para o filme
+                    dirigido por Hayao Miyazaki e lançado pelo
+                    Studio Ghibli em 2004.
+                </p>
+                <p>
+                    Os outros dois livros seguintes apresentam protagonistas
+                    e aventuras próprias, mas permanecem conectados
+                    ao universo da obra original, e é possível ter um vislumbre
+                    do que aconteceu posteriormente com Sophie e Howl.
+                </p>
+            </div>
+
+            <div class="col-12 col-md-5 col-lg-6">
+                <img
+                    src="@@ENDERECO_DAS_IMAGENS/outras/livro.jpg"
+                    class="img-fluid livro__imagem"
+                    alt="Capa do livro"
+                >
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<footer id="rodape">
+    <div class="container">
+        <div class="row">
+
+            <div class="col-12 col-md-4">
+                <h4>O Castelo Animado</h4>
+                <p>
+                    Uma página dedicada à obra de Hayao Miyazaki
+                    e ao universo criado por Diana Wynne Jones.
+                </p>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <h4>Projeto</h4>
+                <p>
+                    Desenvolvido como projeto de estudo
+                    para o curso EBAC.
+                </p>
+                <p> &copy; 2026 — Todos os direitos reservados aos seus respectivos proprietários.</p>
+            </div>
+
+        </div>
+    </div>
+</footer>
+
+    <script src="../lib/bootstrap.bundle.min.js" defer></script>
+    <script src="@@ENDERECO_DO_JS" defer></script>    
+</body>
+</html>

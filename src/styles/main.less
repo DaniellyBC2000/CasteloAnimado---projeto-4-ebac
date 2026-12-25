@@ -1,0 +1,283 @@
+@import "variaveis.less";
+@breakpointMobile: ~"(max-width: 767px)";
+@breakpointTablet: ~"(min-width: 768px) and (max-width: 1023px)";
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-padding-top: 100px;
+}
+
+body {
+    cursor: url("../images/cursor/calcifer-cursor-64.gif") 32 8, auto;
+    background-color: @background-primary-color;
+    color: @text-color;
+    font-family: @font-text;
+    font-size: 18px;
+}
+
+button,
+a,
+button.carousel-control-prev:not(:disabled),
+button.carousel-control-next:not(:disabled) {
+    cursor: url("../images/cursor/calcifer-cursor-64.gif") 32 8, pointer;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: @font-title;
+    font-weight: 700;
+}
+
+#header {
+    background-color: @primary-color;
+
+    h1 {
+        color: @details-color;
+    }
+
+    .nav-link {
+        color: @card-background;
+        transition: color 0.3s ease;
+
+        &:hover,
+        &.active {
+            color: @details-color;
+        }
+    }
+}
+
+section {
+    padding: 56px 0;
+}
+#inicio {
+    background-color: @background-primary-color;
+}
+
+#personagens {
+    background-color: @background-primary-color;
+}
+
+#livros {
+    background-color: @card-background;
+}
+
+#rodape {
+    background-color: @primary-color;
+    color: @text-light;
+    padding: 24px 0;
+
+    h4 {
+        color: @details-color;
+        font-size: 22px;
+        margin-bottom: 8px;
+    }
+
+    p {
+        font-size: 15px;
+        line-height: 1.5;
+        margin-bottom: 8px;
+    }
+}
+
+// Efeito de fogo inspirado no Calcifer
+.fire-effect {
+    width: 12px;
+    height: 20px;
+    pointer-events: none;
+    border-radius: 50% 50% 35% 35%;
+    left: 0;
+    top: 0;
+    margin: 0;
+    position: fixed;
+    transform-origin: center;
+    z-index: 9999;
+
+    background: radial-gradient(
+        ellipse at center,
+        @calcifer-fire1 0%,
+        @calcifer-fire2 35%,
+        @calcifer-fire3 65%,
+        transparent 100%
+    );
+
+    filter: drop-shadow(0 0 5px @calcifer-fire2)
+            drop-shadow(0 0 10px @calcifer-fire3);
+
+    animation: flame-rise 650ms ease-out var(--delay) forwards;
+}
+
+.titulo {
+    font-family: @font-title;
+    font-size: 40px;
+    font-weight: 700;
+    color: @primary-color;
+    text-align: center;
+    margin-bottom: 32px;
+    line-height: 1.2;
+}
+
+.card {
+    background-color: @card-background;
+    border: 1px solid fade(@primary-color, 15%);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px fade(@primary-color, 20%);
+    }
+
+    .card-header {
+        background-color: @primary-color;
+        color: @card-background;
+    }
+
+    .card-title {
+        color: @primary-color;
+    }
+
+    .personagem__imagens {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .imagem-hover {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        transition: opacity 0.3s ease-in-out;
+    }
+
+    .imagem-principal {
+        transition: opacity 0.4s ease;
+    }
+
+    &:hover .imagem-hover {
+        opacity: 1;
+    }
+
+    &:hover .imagem-principal {
+        opacity: 0;
+    }
+}
+}
+
+.secao-castelo {
+    position: relative;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.35)
+        ),
+        url("../images/outras/castelo.gif");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 780px;
+
+    display: flex;
+    align-items: center;
+
+    color: #fff;
+
+    .castelo__conteudo {
+        max-width: 550px;
+    }
+
+    h2 {
+        font-family: @font-title;
+        font-size: 48px;
+        margin-bottom: 8px;
+    }
+
+    .castelo__subtitulo {
+        font-style: italic;
+        font-size: 22px;
+        margin-bottom: 24px;
+    }
+
+    .castelo__descricao {
+        font-size: 19px;
+        line-height: 1.7;
+    }
+}
+
+.livro__imagem {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px fade(@primary-color, 20%);
+}
+
+.btn-primary {
+    background-color: @second-color;
+    border-color: @second-color;
+
+    &:hover {
+        background-color: darken(@second-color, 10%);
+        border-color: darken(@second-color, 10%);
+    }
+}
+
+@keyframes flame-rise {
+    0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        opacity: 0.9;
+        transform: translate(calc(var(--x) * 0.5), -20px) scale(0.8);
+    }
+
+    100% {
+    opacity: 0;
+    transform: translate(var(--x), -20px) scale(0.2);
+
+    }
+}
+
+@media @breakpointMobile {
+    section {
+        padding: 40px 0;
+    }
+
+    .personagem__imagens {
+        height: 200px;
+    }
+
+    .livro__imagem {
+        max-width: 220px;
+    }
+
+    #rodape {
+        padding: 24px 0;
+        text-align: center;
+    }
+
+    .secao-castelo {
+        min-height: 450px;
+        padding: 60px 0;
+    }
+
+    .titulo {
+        font-size: 32px;
+        margin-bottom: 24px;
+    }
+}
+
