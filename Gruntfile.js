@@ -45,6 +45,14 @@ module.exports = function(grunt){
                             {
                                 match: 'ENDERECO_DAS_IMAGENS',
                                 replacement: './images'
+                            },
+                            {
+                                match: 'ENDERECO_DO_BOOTSTRAP_CSS',
+                                replacement: './lib/bootstrap.min.css'
+                            },
+                            {
+                                match: 'ENDERECO_DO_BOOTSTRAP_JS',
+                                replacement: './lib/bootstrap.bundle.min.js'
                             }
                         ]
                     },
@@ -71,6 +79,14 @@ module.exports = function(grunt){
                             {
                                 match: 'ENDERECO_DAS_IMAGENS',
                                 replacement: './images'
+                            },
+                            {
+                                match: 'ENDERECO_DO_BOOTSTRAP_CSS',
+                                replacement: './lib/bootstrap.min.css'
+                            },
+                            {
+                                match: 'ENDERECO_DO_BOOTSTRAP_JS',
+                                replacement: './lib/bootstrap.bundle.min.js'
                             }
                         ]
                     },
@@ -115,6 +131,20 @@ module.exports = function(grunt){
                     src: ['**/*'],
                     dest: 'dev/images/',
                     filter: 'isFile'
+                },
+                bootstrapDev: {
+                    expand: true,
+                    cwd: 'lib/',
+                    src: ['**/*'],
+                    dest: 'dev/lib/',
+                    filter: 'isFile'
+                },
+                bootstrapDist: {
+                    expand: true,
+                    cwd: 'lib/',
+                    src: ['**/*'],
+                    dest: 'dist/lib/',
+                    filter: 'isFile'
                 }
             },
 
@@ -139,8 +169,8 @@ module.exports = function(grunt){
     grunt.loadNpmTasks('grunt-contrib-copy');
 
     grunt.registerTask('default', ['watch']);
-    grunt.registerTask('build', ['less:production', 'htmlmin:dist', 'replace:dist', 'clean', 'uglify', 'imagemin']);
-    grunt.registerTask('dev', ['less:development', 'replace:dev', 'copy:images']);
+    grunt.registerTask('build', ['less:production', 'htmlmin:dist', 'replace:dist', 'clean', 'uglify', 'imagemin', 'copy:bootstrapDist']);
+    grunt.registerTask('dev', ['less:development', 'replace:dev', 'copy:images', 'copy:bootstrapDev']);
 
 
 }
